@@ -13,13 +13,11 @@
 2. **System & Module Deep-Dive**:
    - Monitored Systems:
      1. **Smart School Platform** (Education)
-     2. **RT Pintar** (Civic & Smart City)
-     3. **Koperasi Digital** (Fintech)
-     4. **SPPG Management** (Supply Chain & Production)
-     5. **Environmental Monitoring Platform** (IoT & Telemetry)
-     6. **AI Development Control Center** (MLOps & LLMs)
-     7. **IoT Product R&D** (Hardware & Firmware)
-     8. **Universal Bridge** (Enterprise Integration)
+     2. **SPPG Management** (Supply Chain & Production)
+     3. **Environmental Monitoring Platform** (IoT & Telemetry)
+     4. **AI Development Control Center** (MLOps & LLMs)
+     5. **IoT Product R&D** (Hardware & Firmware)
+     6. **Universal Bridge** (Enterprise Integration)
    - Module breakdown with progress bars (e.g. Core Platform 100%, Student Management 80%, Academic 75%, Finance 60%, Parent App 45%, Teacher App 30%, Security 20%, AI 10%).
 3. **Automated Recursive Progress Rollup**:
    - `Subtask Checklists` ➔ `Task Progress` ➔ `Module Progress` ➔ `Project Progress` ➔ `System Progress` ➔ `Portfolio Progress`.
